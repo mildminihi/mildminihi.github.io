@@ -25,7 +25,7 @@ footer { color:var(--muted); font-size:13px; margin-top:48px; }
 .hero { text-align:center; padding: 12px 0 8px; }
 .app-icon { border-radius: 26px; box-shadow: 0 10px 40px rgba(254,174,52,.25); }
 .hero h1 { font-size: clamp(34px, 7vw, 56px); margin: 18px 0 6px; }
-.th { color: var(--accent); margin: 0 0 8px; font-size: 15px; }
+
 .lead { max-width: 560px; margin: 12px auto 20px; font-size: 18px; }
 .cta { display:inline-block; background:var(--accent); color:#181425; font-weight:800; text-decoration:none; padding:14px 28px; border-radius:14px; font-size:18px; }
 .cta:hover { filter: brightness(1.08); }
@@ -40,5 +40,19 @@ footer { color:var(--muted); font-size:13px; margin-top:48px; }
 @media (max-width: 520px) { .shots img { height: 380px; } }
 .soon { display:inline-block; margin:6px 0 0; padding:6px 14px; border:1px dashed var(--muted); border-radius:999px; color:var(--text); font-size:14px; }
 .soon strong { color:var(--accent); }
-.th-inline { color:var(--muted); }
-.center.soon { display:block; width:fit-content; margin:12px auto 0; }
+
+
+
+/* Language switch: every bilingual element carries data-l="en" or data-l="th" */
+html[data-lang="en"] [data-l="th"], html[data-lang="th"] [data-l="en"] { display: none !important; }
+nav { display:flex; align-items:center; gap:4px 16px; flex-wrap:wrap; }
+nav a { margin-left:0; }
+.langsw { display:inline-flex; border:1px solid var(--muted); border-radius:999px; overflow:hidden; }
+.langsw button { background:none; border:0; color:var(--muted); font:600 13px/1 inherit; font-family:inherit; padding:6px 12px; cursor:pointer; }
+.langsw button[aria-pressed="true"] { background:var(--accent); color:#181425; }
+.roadmap { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:14px; }
+.roadmap .card { margin:0; }
+.badge { display:inline-block; font-size:12px; font-weight:700; padding:2px 10px; border-radius:999px; background:#3a4466; color:var(--text); margin-bottom:6px; }
+.badge.next { background:var(--accent); color:#181425; }
+.roadmap ul { margin:8px 0 0; padding-left:20px; }
+.roadmap li { font-size:15px; margin-bottom:4px; }
