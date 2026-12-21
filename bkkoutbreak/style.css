@@ -38,3 +38,7 @@ footer { color:var(--muted); font-size:13px; margin-top:48px; }
 .fair { margin-top:24px; text-align:center; }
 .center { text-align:center; margin-top:32px; }
 @media (max-width: 520px) { .shots img { height: 380px; } }
+.soon { display:inline-block; margin:6px 0 0; padding:6px 14px; border:1px dashed var(--muted); border-radius:999px; color:var(--text); font-size:14px; }
+.soon strong { color:var(--accent); }
+.th-inline { color:var(--muted); }
+.center.soon { display:block; width:fit-content; margin:12px auto 0; }
